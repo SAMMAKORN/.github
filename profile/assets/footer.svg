@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100" role="img" aria-label="Footer">
+  <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9FB4FF" stroke-opacity="0.05"/></pattern></defs>
+  <rect x="1" y="1" width="1198" height="98" rx="12" fill="#040817" stroke="#16224A"/>
+  <rect x="1" y="1" width="1198" height="98" rx="12" fill="url(#g)"/>
+  <text x="600" y="38" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#FFFFFF">SAMMAKORN PUBLIC CO., LTD.</text>
+  <text x="600" y="62" text-anchor="middle" font-family="'Leelawadee UI','Tahoma','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#D4BC82">บริษัท สัมมากร จำกัด (มหาชน)</text>
+  <text x="600" y="84" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" fill="#8B93A7">All source code is private and proprietary</text>
+</svg>

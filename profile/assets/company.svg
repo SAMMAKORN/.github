@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Company profile">
+  <rect x="1" y="1" width="1198" height="388" rx="12" fill="#0B0F17" stroke="#16224A"/>
+  <path d="M1 13 a12 12 0 0 1 12 -12 H1187 a12 12 0 0 1 12 12 V44 H1 Z" fill="#0D1530"/>
+  <line x1="1" y1="44" x2="1199" y2="44" stroke="#16224A"/>
+  <circle cx="28" cy="23" r="6" fill="#FF5F57"/><circle cx="48" cy="23" r="6" fill="#FEBC2E"/><circle cx="68" cy="23" r="6" fill="#28C840"/>
+  <text x="600" y="28" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" fill="#8B93A7">~/sammakorn — company.json</text>
+  <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16">
+    <text x="36" y="76" fill="#8B93A7"><tspan fill="#D4BC82">$</tspan> cat company.json</text>
+    <text x="36" y="104" fill="#8B93A7">{</text>
+    <text x="36" y="132"><tspan fill="#7FD6FF" dx="20">"company"</tspan><tspan fill="#8B93A7">: </tspan><tspan fill="#D4BC82">"Sammakorn Public Company Limited"</tspan><tspan fill="#8B93A7">,</tspan></text><text x="36" y="160"><tspan fill="#7FD6FF" dx="20">"founded"</tspan><tspan fill="#8B93A7">: </tspan><tspan fill="#7FD6FF">1970</tspan><tspan fill="#8B93A7">,</tspan></text><text x="36" y="188"><tspan fill="#7FD6FF" dx="20">"listed"</tspan><tspan fill="#8B93A7">: </tspan><tspan fill="#D4BC82">"SET: SAMCO"</tspan><tspan fill="#8B93A7">,</tspan></text><text x="36" y="216"><tspan fill="#7FD6FF" dx="20">"business"</tspan><tspan fill="#8B93A7">: </tspan><tspan fill="#D4BC82">"Residential property development"</tspan><tspan fill="#8B93A7">,</tspan></text><text x="36" y="244"><tspan fill="#7FD6FF" dx="20">"homes_delivered"</tspan><tspan fill="#8B93A7">: </tspan><tspan fill="#D4BC82">"6,000+"</tspan><tspan fill="#8B93A7">,</tspan></text><text x="36" y="272"><tspan fill="#7FD6FF" dx="20">"tech_team"</tspan><tspan fill="#8B93A7">: </tspan><tspan fill="#D4BC82">"In-house Digital &amp; Technology"</tspan><tspan fill="#8B93A7">,</tspan></text><text x="36" y="300"><tspan fill="#7FD6FF" dx="20">"headquarters"</tspan><tspan fill="#8B93A7">: </tspan><tspan fill="#D4BC82">"Spring Tower, Bangkok, Thailand"</tspan><tspan fill="#8B93A7"></tspan></text>
+    <text x="36" y="328" fill="#8B93A7">}</text>
+    <text x="36" y="362" fill="#8B93A7"><tspan fill="#D4BC82">$</tspan> _<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" calcMode="discrete"/></text>
+  </g>
+</svg>
